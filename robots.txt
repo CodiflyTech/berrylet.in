@@ -1,0 +1,6 @@
+# Berrylet Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://berrylet.in/sitemap.xml

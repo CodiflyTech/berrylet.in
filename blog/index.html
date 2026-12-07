@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Berrylet Cookie Blog – Tea-Time Cookie Guides, Recipes & Stories</title>
+  <meta name="description" content="Discover expert guides on tea-time cookies, chocolate vs coconut cookie pairings, jeera biscuits stories, and why Berrylet artisan cookies are India's favorite everyday snack.">
+  <meta name="keywords" content="Buy cookies online, Cookies online India, Tea time cookies, Chocolate cookies online, Coconut cookies online, Jeera biscuits India, Berrylet blog">
+  <link rel="canonical" href="https://berrylet.in/blog/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../Berrylet_logo.png">
+  <link rel="shortcut icon" type="image/png" href="../Berrylet_logo.png">
+  <link rel="apple-touch-icon" href="../Berrylet_logo.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Berrylet Cookie Blog – Tea-Time Cookie Guides & Stories">
+  <meta property="og:description" content="Explore delicious articles on choosing the best cookies for evening tea, chocolate vs coconut cookie pairings, and savory jeera biscuits.">
+  <meta property="og:url" content="https://berrylet.in/blog/">
+  <meta property="og:image" content="https://berrylet.in/Berrylet_logo.png">
+
+  <!-- Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Playfair+Display:wght@800;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --maroon: #6e0f31;
+      --maroon2: #8a1540;
+      --ink: #1c171a;
+      --text: #4a4347;
+      --pink: #fbf3f6;
+      --line: #e8cfd8;
+    }
+    *, *::before, *::after { box-sizing: inherit; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: #fdfbfc;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: 72px;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(232, 207, 216, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+    }
+    nav .logo { width: 44px; height: auto; }
+    nav ul { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; }
+    nav a { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: #3b3538; font-weight: 500; }
+    nav a:hover { color: var(--maroon); }
+
+    .breadcrumbs {
+      max-width: 1000px;
+      margin: 20px auto 0;
+      padding: 0 20px;
+      font-size: 14px;
+      color: #777;
+    }
+    .breadcrumbs a { color: var(--maroon); font-weight: 500; }
+
+    header.blog-hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 99px;
+      background: rgba(251, 241, 245, 0.8);
+      border: 1px solid var(--line);
+      color: var(--maroon);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      color: var(--ink);
+      margin: 0 0 16px;
+      line-height: 1.2;
+    }
+    header.blog-hero p { font-size: 18px; color: #555; }
+
+    main.blog-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 20px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+    }
+
+    article.card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .3s, box-shadow .3s;
+      box-shadow: 0 16px 40px rgba(110, 15, 49, .06);
+    }
+    article.card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 50px rgba(110, 15, 49, .12);
+    }
+    article.card h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 22px;
+      color: var(--maroon);
+      margin: 0 0 12px;
+    }
+    article.card p { font-size: 15px; color: var(--text); margin-bottom: 20px; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 14px; }
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--maroon);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* Featured Article Section */
+    .featured-article {
+      max-width: 1000px;
+      margin: 40px auto 60px;
+      background: linear-gradient(135deg, rgba(253, 245, 248, 0.85), rgba(255, 255, 255, 0.75));
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 20px 50px rgba(110, 15, 49, .06);
+    }
+    .featured-article h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 28px;
+      color: var(--maroon);
+      margin-top: 0;
+    }
+
+    footer {
+      background: rgba(246, 240, 244, 0.75);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid rgba(232, 207, 216, 0.6);
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+
+  <!-- JSON-LD Breadcrumb & Blog Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://berrylet.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://berrylet.in/blog/"
+          }
+        ]
+      },
+      {
+        "@type": "Blog",
+        "name": "Berrylet Artisan Cookie Blog",
+        "url": "https://berrylet.in/blog/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Berrylet (Aruma Products Private Limited)",
+          "logo": "https://berrylet.in/Berrylet_logo.png"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a href="../index.html"><img class="logo" src="../Berrylet_logo.png" alt="Berrylet Logo"></a>
+    <ul>
+      <li><a href="../index.html#shop">Shop</a></li>
+      <li><a href="../index.html#story">Our Story</a></li>
+      <li><a href="index.html">Blog</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumbs">
+    <a href="../index.html">Home</a> &rsaquo; <span>Cookie Blog &amp; Guides</span>
+  </div>
+
+  <header class="blog-hero">
+    <span class="badge">Artisan Cookie Journal</span>
+    <h1>The Berrylet Cookie Blog</h1>
+    <p>Discover stories, pairing guides, and baking insights for cookie lovers in India. Learn why pure ghee, real ingredients, and traditional craftsmanship make every tea-time special.</p>
+  </header>
+
+  <section class="featured-article">
+    <span class="badge">Featured Guide</span>
+    <h2>Best Cookies to Enjoy With Evening Tea in India</h2>
+    <div class="meta">Published by Berrylet Culinary Team | Category: Tea-Time Pairing</div>
+    <p>In Indian households, evening chai is incomplete without a crunchy sidekick. Whether you prefer sweet <a href="../index.html#coconut" style="color:var(--maroon);font-weight:600;">Rich Coconut Crunch cookies</a> or savory <a href="../index.html#jeera" style="color:var(--maroon);font-weight:600;">Roasted Jeera biscuits</a>, matching the right cookie flavor elevates your tea break into a daily ritual of indulgence.</p>
+    <p>Pure ghee cookies offer an authentic aroma that pairs seamlessly with milk tea, green tea, or strong filter coffee. Explore how Berrylet handcrafted packaged cookies deliver that bakery-fresh crunch in every pack.</p>
+    <div style="margin-top:20px; display:flex; gap:16px; flex-wrap:wrap;">
+      <a href="post-evening-tea.html" class="read-more" style="background:var(--maroon); color:#fff; padding:10px 20px; border-radius:99px;">Read Full Guide &rarr;</a>
+      <a href="../index.html#shop" class="read-more" style="padding:10px 20px;">Shop Tea Time Cookies &rarr;</a>
+    </div>
+  </section>
+
+  <main class="blog-grid">
+    <article class="card">
+      <div>
+        <span class="badge">Comparison</span>
+        <h2>Chocolate Cookies vs Chocolate Biscuits</h2>
+        <div class="meta">March 2026 | 4 min read</div>
+        <p>What makes a premium chocolate cookie different from a standard chocolate biscuit? From rich cocoa content to butter texture, learn what to look for when you buy chocolate cookies online in India.</p>
+      </div>
+      <a href="post-chocolate-vs-biscuits.html" class="read-more">Read Full Article &rarr;</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">Flavour Culture</span>
+        <h2>Why Jeera Biscuits Are Popular in India</h2>
+        <div class="meta">March 2026 | 5 min read</div>
+        <p>Roasted cumin (jeera) provides a warm, aromatic umami flavor that balances the sweetness of Indian tea. Discover the rich history of savory jeera cookies and namkeen biscuits in traditional teatime culture.</p>
+      </div>
+      <a href="post-jeera-popularity.html" class="read-more">Read Full Article &rarr;</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">Tropical Treats</span>
+        <h2>Coconut Cookies: A Delicious Tea-Time Treat</h2>
+        <div class="meta">March 2026 | 3 min read</div>
+        <p>Real desiccated coconut flakes folded into pure ghee dough create a delightful tropical crunch. Learn why crispy coconut biscuits online remain a top choice for families and gift hampers across India.</p>
+      </div>
+      <a href="post-coconut-treat.html" class="read-more">Read Full Article &rarr;</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="badge">Guide</span>
+        <h2>Different Cookie Flavours Worth Trying</h2>
+        <div class="meta">March 2026 | 4 min read</div>
+        <p>From chocolate chip to traditional jeera and sweet coconut, explore how different cookie varieties satisfy diverse craving profiles for morning breakfasts, afternoon tea, and late-night snacking.</p>
+      </div>
+      <a href="post-flavours-worth-trying.html" class="read-more">Read Full Article &rarr;</a>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Aruma Products Private Limited. All Rights Reserved. | <a href="../privacy.html">Privacy Policy</a> | <a href="../terms.html">Terms &amp; Conditions</a>
+  </footer>
+</body>
+</html>

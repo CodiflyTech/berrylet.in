@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://berrylet.in/</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://berrylet.in/Berrylet_logo.png</image:loc>
+      <image:title>Berrylet Premium Artisan Cookies</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berrylet.in/coconut/coco%202.png</image:loc>
+      <image:title>Rich Coconut Crunch Cookies - Berrylet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berrylet.in/chocolate/choc%201.png</image:loc>
+      <image:title>Loaded Choco Chip Cookies - Berrylet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berrylet.in/jeera/jeera%201.png</image:loc>
+      <image:title>Roasted Jeera Crunch Savoury Biscuits - Berrylet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/post-evening-tea.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/post-chocolate-vs-biscuits.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/post-jeera-popularity.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/post-coconut-treat.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/blog/post-flavours-worth-trying.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/privacy.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://berrylet.in/terms.html</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
